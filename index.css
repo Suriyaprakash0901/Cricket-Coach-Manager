@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-[#0f1f0f] text-white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.cricket-gradient-border {
+  background:
+    linear-gradient(#0f1f0f, #0f1f0f) padding-box,
+    radial-gradient(circle at 0 0, #FFD700, transparent 60%),
+    radial-gradient(circle at 100% 100%, #1a7a1a, transparent 60%) border-box;
+  border: 1px solid transparent;
+}
+
